@@ -1,5 +1,7 @@
 # deck-prep
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25161242.svg)](https://doi.org/10.5281/zenodo.25161242)
+
 A Claude skill that builds slide decks for research talks from your own material (manuscript, abstract, results, figures, analysis code) on whatever template you have to use. It stops at a storyboard for your approval, then makes figures, writes speaker notes and ends with a review sheet that shows every slide with its notes, sources, open placeholders and layout problems.
 
 ## How it's organized
