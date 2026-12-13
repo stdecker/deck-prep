@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "deck-prep: research talk slide decks on any template"
+abstract: "Builds slide decks for research talks from a researcher's own material on any slide template. Separates the template (look), arc (storyboard shape), venue (meeting rules) and content, stops at a storyboard for approval, and ends with a rendered review sheet that lists open placeholders and layout problems. Profiles existing .pptx/.potx templates, designs new ones from a short brief, and outputs .pptx and PDF."
+type: software
+authors:
+  - family-names: Decker
+    given-names: Stephen
+    alias: stdecker
+    orcid: "https://orcid.org/0000-0001-5867-1294"
+version: "0.1.0"
+date-released: "2026-12-13"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/stdecker/deck-prep"
+keywords:
+  - "scientific presentations"
+  - "slide decks"
+  - "PowerPoint"
+  - "research talks"
+  - "Claude skill"
